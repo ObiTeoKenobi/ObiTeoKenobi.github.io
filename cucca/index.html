@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cucca: regole del gioco di carte tra Briscola e Bestia</title>
+<meta name="description" content="Come si gioca a Cucca, gioco di carte italiano di prese per 4 giocatori: distribuzione, briscola, cambio, punteggio, Cucca a Denari e differenze con Briscola e Bestia.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cucca: regole del gioco di carte tra Briscola e Bestia">
+<meta property="og:description" content="Come si gioca a Cucca, gioco di carte italiano di prese per 4 giocatori: distribuzione, briscola, cambio, punteggio, Cucca a Denari e differenze con Briscola e Bestia.">
+<link rel="canonical" href="https://obiteokenobi.github.io/cucca/">
+<meta property="og:url" content="https://obiteokenobi.github.io/cucca/">
+<meta property="og:image" content="https://obiteokenobi.github.io/cucca/img/cucca.jpg">
+<link rel="icon" href="img/icona.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "Cucca",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "inLanguage": "it",
+   "url": "https://play.google.com/store/apps/details?id=it.mcarraro.cucca",
+   "description": "Cucca è un gioco di carte italiano di prese per 4 giocatori, con 36 carte regionali. Si parte da 21 punti, ogni presa ne toglie uno e vince chi arriva per primo a zero o meno.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "image": "https://obiteokenobi.github.io/cucca/img/icona.png"
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "it",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Che cos’è la Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cucca è un gioco di carte italiano di prese per 4 giocatori, con 36 carte regionali. Si parte da 21 punti, ogni presa ne toglie uno e vince chi arriva per primo a zero o meno."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quante carte si usano per giocare a Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si usano 36 carte: un mazzo regionale da 40 senza i quattro 2. Ogni giocatore ne riceve 5 e una carta scoperta indica la briscola."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual è l’ordine di presa delle carte?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dalla più forte alla più debole: Asso, 3, Re, Cavallo, Fante, 7, 6, 5, 4."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Che cosa succede quando si chiama Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Chi chiama Cucca gioca contro tutti, nessuno può passare e non si cambiano le carte. Deve vincere almeno 3 prese su 5, ognuna delle quali vale 2 punti. Se non ci riesce prende 10 punti di penalità."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Che cos’è la Cucca a Denari?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "È la Cucca chiamata quando la briscola è Denari. Chi la chiama deve vincere tutte e 5 le prese: ognuna vale 4 punti, quindi scende di 20. Se fallisce sale di 20."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Che cosa succede se non si vince nessuna presa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Chi ha scelto di giocare e non vince nessuna presa sale di 5 punti. In un turno con la Cucca sale di 10, o di 20 se la briscola è Denari."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quando non si può passare?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non si può passare quando si hanno 6 punti o meno. Inoltre, se qualcuno chiama Cucca, giocano tutti."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Che differenza c’è tra Cucca e Briscola?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nella Briscola si sommano i punti delle carte prese e si può giocare qualsiasi carta. Nella Cucca conta il numero di prese, si deve rispondere al seme e prima del gioco si decide se partecipare."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si può giocare a Cucca sul telefono senza internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. L’app Cucca per Android fa giocare contro tre avversari guidati dal computer e le partite funzionano anche senza connessione."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto costa l’app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "L’app è gratuita e contiene pubblicità, che si può togliere con un acquisto facoltativo."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--felt:#0c3b2b;--deep:#072a1e;--line:#2c6b52;--gold:#f3c95e;--cream:#f7f0e1;--soft:#c9dccf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--felt);color:var(--cream);font:18px/1.6 Nunito,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,44px);color:var(--gold);margin:0 0 16px}
+h2{font-size:27px;color:var(--gold);margin:48px 0 12px}
+h3{font-size:19px;margin:26px 0 4px}
+p{margin:0 0 14px} li{margin:0 0 8px}
+a{color:var(--gold)}
+.hero{display:block;width:100%;height:auto;border-radius:16px;margin:0 0 28px}
+.btn{display:inline-block;margin:8px 0;padding:13px 24px;border-radius:12px;background:var(--gold);color:#23200f;font-weight:800;text-decoration:none}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 0 6px}
+.shots img{width:200px;height:auto;flex:none;border-radius:14px}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{color:var(--gold)} tbody th{font-weight:600;color:var(--soft)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<img class="hero" src="img/cucca.jpg" width="1024" height="500" alt="Cinque carte regionali a ventaglio su panno verde con la scritta Quanto vale la tua mano?">
+<h1>Cucca, il gioco di carte tra Briscola e Bestia</h1>
+<p>Cucca è un gioco di carte italiano di prese per 4 giocatori, con 36 carte regionali. Si parte da 21 punti, ogni presa ne toglie uno e vince chi arriva per primo a zero o meno. Prima di ogni turno si decide se passare, giocare o chiamare Cucca, cioè sfidare da soli gli altri tre.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Cucca per Android su Google Play</a></p>
+<div class="shots">
+<img src="img/01_presa.jpg" width="540" height="960" alt="Quattro carte trevigiane giocate sul tavolo verde di Cucca, con la briscola in alto">
+<img src="img/02_decisione.jpg" width="540" height="960" alt="La scelta tra Passa, Gioca e Cucca con una mano di carte napoletane">
+<img src="img/03_cucca.jpg" width="540" height="960" alt="Il giocatore chiama Cucca con una mano di carte siciliane">
+<img src="img/05_mazzi.jpg" width="540" height="960" alt="I mazzi regionali tra cui scegliere nell’app Cucca">
+</div>
+
+<h2>L’app per Android</h2>
+<ul>
+<li><strong>Tre livelli di difficoltà.</strong> Facile per imparare, Normale per una partita equilibrata, Esperto per chi conta le carte.</li>
+<li><strong>14 mazzi.</strong> Trevigiane, Napoletane, Siciliane, Sarde, Piacentine, Romagnole, Bergamasche, Bresciane, Trentine, Triestine, Milanesi, Genovesi, Toscane e Francesi.</li>
+<li><strong>Sfida del giorno.</strong> Ogni giorno una partita con le stesse carte per tutti: un solo tentativo e tre stelle da conquistare.</li>
+<li><strong>Tutorial e suggerimenti.</strong> La prima mano è guidata; poi, se hai un dubbio, un suggerimento ti spiega quale mossa conviene.</li>
+</ul>
+
+<h2>Come si gioca a Cucca</h2>
+<ol>
+<li><strong>Distribuzione.</strong> Il mazziere mescola 36 carte (senza i 2), ne dà 5 a testa e ne scopre una: il suo seme è la briscola.</li>
+<li><strong>Scelta.</strong> In senso orario, a partire da chi segue il mazziere, ognuno passa, gioca o chiama Cucca. Con 6 punti o meno non si può passare. Se tutti passano si ridistribuisce; se gioca una persona sola, scende di 5 punti senza giocare le carte.</li>
+<li><strong>Cambio.</strong> Chi gioca può cambiare fino a 4 carte. Se è stata chiamata la Cucca il cambio non c’è.</li>
+<li><strong>Prese.</strong> Si giocano 5 prese. Bisogna rispondere al seme e, se possibile, superare la carta vincente. Chi non ha il seme deve giocare una briscola; se non ha neanche quella gioca ciò che vuole. Chi apre la presa e ha l’Asso di briscola deve giocarlo.</li>
+<li><strong>Punti.</strong> Si contano le prese e si aggiorna il punteggio. Vince chi arriva per primo a zero o meno.</li>
+</ol>
+<p>Ordine di presa, dalla carta più forte: Asso, 3, Re, Cavallo, Fante, 7, 6, 5, 4.</p>
+
+<h2>Punteggio</h2>
+<div class="t"><table><thead><tr><th scope="col">Situazione</th><th scope="col">Turno normale</th><th scope="col">Cucca</th><th scope="col">Cucca a Denari</th></tr></thead><tbody><tr><th scope="row">Ogni presa vinta</th><td>−1</td><td>−2</td><td>−4</td></tr><tr><th scope="row">Nessuna presa vinta</th><td>+5</td><td>+10</td><td>+20</td></tr><tr><th scope="row">Chi chiama non raggiunge le prese richieste</th><td>—</td><td>+10</td><td>+20</td></tr><tr><th scope="row">Prese richieste a chi chiama</th><td>—</td><td>3 su 5</td><td>5 su 5</td></tr></tbody></table></div>
+
+<h2>Cucca e Briscola a confronto</h2>
+<div class="t"><table><thead><tr><th scope="col"></th><th scope="col">Cucca</th><th scope="col">Briscola</th></tr></thead><tbody><tr><th scope="row">Giocatori</th><td>4</td><td>2, 3 o 4</td></tr><tr><th scope="row">Carte</th><td>36, senza i 2</td><td>40</td></tr><tr><th scope="row">Che cosa conta</th><td>Il numero di prese</td><td>I punti delle carte prese</td></tr><tr><th scope="row">Rispondere al seme</th><td>Obbligatorio</td><td>Non obbligatorio</td></tr><tr><th scope="row">Scelta prima di giocare</th><td>Passa, gioca o chiama Cucca</td><td>Nessuna</td></tr><tr><th scope="row">Cambio delle carte</th><td>Fino a 4 carte</td><td>Nessuno</td></tr><tr><th scope="row">Chi vince</th><td>Chi scende per primo a zero</td><td>Chi supera 60 punti</td></tr></tbody></table></div>
+<p style="margin-top:16px">Con la Bestia la Cucca ha in comune la scelta se giocare o passare e la penalità per chi non prende. Nella Cucca però la penalità è in punti: non ci sono piatto, puntate o soldi.</p>
+
+<h2>Domande frequenti</h2>
+<h3>Che cos’è la Cucca?</h3><p>Cucca è un gioco di carte italiano di prese per 4 giocatori, con 36 carte regionali. Si parte da 21 punti, ogni presa ne toglie uno e vince chi arriva per primo a zero o meno.</p><h3>Quante carte si usano per giocare a Cucca?</h3><p>Si usano 36 carte: un mazzo regionale da 40 senza i quattro 2. Ogni giocatore ne riceve 5 e una carta scoperta indica la briscola.</p><h3>Qual è l’ordine di presa delle carte?</h3><p>Dalla più forte alla più debole: Asso, 3, Re, Cavallo, Fante, 7, 6, 5, 4.</p><h3>Che cosa succede quando si chiama Cucca?</h3><p>Chi chiama Cucca gioca contro tutti, nessuno può passare e non si cambiano le carte. Deve vincere almeno 3 prese su 5, ognuna delle quali vale 2 punti. Se non ci riesce prende 10 punti di penalità.</p><h3>Che cos’è la Cucca a Denari?</h3><p>È la Cucca chiamata quando la briscola è Denari. Chi la chiama deve vincere tutte e 5 le prese: ognuna vale 4 punti, quindi scende di 20. Se fallisce sale di 20.</p><h3>Che cosa succede se non si vince nessuna presa?</h3><p>Chi ha scelto di giocare e non vince nessuna presa sale di 5 punti. In un turno con la Cucca sale di 10, o di 20 se la briscola è Denari.</p><h3>Quando non si può passare?</h3><p>Non si può passare quando si hanno 6 punti o meno. Inoltre, se qualcuno chiama Cucca, giocano tutti.</p><h3>Che differenza c’è tra Cucca e Briscola?</h3><p>Nella Briscola si sommano i punti delle carte prese e si può giocare qualsiasi carta. Nella Cucca conta il numero di prese, si deve rispondere al seme e prima del gioco si decide se partecipare.</p><h3>Si può giocare a Cucca sul telefono senza internet?</h3><p>Sì. L’app Cucca per Android fa giocare contro tre avversari guidati dal computer e le partite funzionano anche senza connessione.</p><h3>Quanto costa l’app?</h3><p>L’app è gratuita e contiene pubblicità, che si può togliere con un acquisto facoltativo.</p>
+<footer>Le regole descritte qui sono quelle predefinite dell’app Cucca per Android. Nelle impostazioni si possono cambiare i punti di partenza e altre opzioni.<br><a href="https://sites.google.com/view/cucca">Informativa sulla privacy</a> · <a href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Google Play</a></footer>
+</main>
+</body>
+</html>
