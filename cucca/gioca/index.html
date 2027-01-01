@@ -23,16 +23,21 @@ a.s{background:none;color:#f6ecd2;border:2px solid #f3c95a}
 <body>
 <main>
 <img src="../img/icona.png" alt="Icona di Cucca">
-<h1>Ti hanno invitato a giocare a Cucca</h1>
+<h1 data-en="You have been invited to play Cucca">Ti hanno invitato a giocare a Cucca</h1>
 <div id="stanza" hidden>
-<p>Codice della stanza</p>
+<p data-en="Room code">Codice della stanza</p>
 <div id="codice"></div>
-<a class="b" id="apri" href="#">Apri il gioco</a>
+<a class="b" id="apri" href="#" data-en="Open the game">Apri il gioco</a>
 </div>
-<a class="b s" href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Scarica Cucca dal Play Store</a>
-<p>Dopo averlo installato torna su questo link, oppure apri il gioco, tocca “Gioca online” e scrivi il codice. Cucca è solo per Android.</p>
+<a class="b s" href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca" data-en="Get Cucca from the Play Store">Scarica Cucca dal Play Store</a>
+<p data-en="Once it is installed come back to this link, or open the game, tap “Play online” and type the code. Cucca is for Android only.">Dopo averlo installato torna su questo link, oppure apri il gioco, tocca “Gioca online” e scrivi il codice. Cucca è solo per Android.</p>
 </main>
 <script>
+if (!/^it/i.test(navigator.language || "it")) {
+  document.documentElement.lang = "en";
+  document.querySelectorAll("[data-en]").forEach(function (e) { e.textContent = e.dataset.en; });
+  document.title = "You have been invited to play Cucca";
+}
 var c = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
 if (/^[A-HJKMNP-Z2-9]{6}$/.test(c)) {
   document.getElementById("codice").textContent = c;
