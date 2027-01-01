@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cucca: rules of the Italian card game like Briscola</title>
+<meta name="description" content="How to play Cucca, an Italian trick-taking card game for 4 players: deal, trumps, swapping, scoring, and how it differs from Briscola and Bestia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Cucca: rules of the Italian card game like Briscola">
+<meta property="og:description" content="How to play Cucca, an Italian trick-taking card game for 4 players: deal, trumps, swapping, scoring, and how it differs from Briscola and Bestia.">
+<link rel="canonical" href="https://obiteokenobi.github.io/cucca/en/">
+<link rel="alternate" hreflang="it" href="https://obiteokenobi.github.io/cucca/">
+<link rel="alternate" hreflang="en" href="https://obiteokenobi.github.io/cucca/en/">
+<link rel="alternate" hreflang="x-default" href="https://obiteokenobi.github.io/cucca/en/">
+<meta property="og:url" content="https://obiteokenobi.github.io/cucca/en/">
+<meta property="og:image" content="https://obiteokenobi.github.io/cucca/en/img/cucca.jpg">
+<link rel="icon" href="../img/icona.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "Cucca",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "inLanguage": "it",
+   "url": "https://play.google.com/store/apps/details?id=it.mcarraro.cucca",
+   "description": "Cucca is an Italian trick-taking card game for 4 players, played with 36 regional cards. Everyone starts at 21 points, each trick takes one away, and the first player to reach zero or less wins.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "image": "https://obiteokenobi.github.io/cucca/img/icona.png"
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cucca is an Italian trick-taking card game for 4 players, played with 36 regional cards. Everyone starts at 21 points, each trick takes one away, and the first player to reach zero or less wins."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many cards do you need to play Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You need 36 cards: a 40-card Italian regional deck without the four 2s. Each player gets 5 cards, and one card turned face up shows the trump suit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the ranking of the cards?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From highest to lowest: Ace, 3, King, Knight, Jack, 7, 6, 5, 4."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when someone calls Cucca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The caller plays against everyone, nobody can pass and no cards are swapped. The caller must win at least 3 tricks out of 5, each worth 2 points, or take a 10-point penalty."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a Cucca in Coins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a Cucca called when Coins (Denari) is the trump suit. The caller must win all 5 tricks: each is worth 4 points, so the score drops by 20. If the caller fails, it rises by 20."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if you win no tricks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A player who chose to play and wins no tricks goes up by 5 points. In a turn with a Cucca it is 10, or 20 if Coins is the trump suit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When can you not pass?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You cannot pass with 6 points or fewer. Also, if someone calls Cucca, everyone plays."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Cucca and Briscola?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Briscola you add up the points of the cards you win and you can play any card. In Cucca the number of tricks matters, you must follow suit, and you decide whether to take part before play starts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I play Cucca online with friends?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. From version 002.006 of the Android app you can create a private room and send the link or the code: 4 players, each on their own phone. There are public rooms too, and the computer takes any free seats."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I play Cucca on my phone without internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Cucca app for Android lets you play against three computer opponents, and those matches work without a connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the app in English?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. The menus and the tutorial are in Italian; the rules on this page are all you need to follow a match."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does the app cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The app is free and contains ads."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--felt:#0c3b2b;--deep:#072a1e;--line:#2c6b52;--gold:#f3c95e;--cream:#f7f0e1;--soft:#c9dccf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--felt);color:var(--cream);font:18px/1.6 Nunito,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,44px);color:var(--gold);margin:0 0 16px}
+h2{font-size:27px;color:var(--gold);margin:48px 0 12px}
+h3{font-size:19px;margin:26px 0 4px}
+p{margin:0 0 14px} li{margin:0 0 8px}
+a{color:var(--gold)}
+.hero{display:block;width:100%;height:auto;border-radius:16px;margin:0 0 28px}
+.btn{display:inline-block;margin:8px 0;padding:13px 24px;border-radius:12px;background:var(--gold);color:#23200f;font-weight:800;text-decoration:none}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 0 6px}
+.shots img{width:200px;height:auto;flex:none;border-radius:14px}
+.t{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{color:var(--gold)} tbody th{font-weight:600;color:var(--soft)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+.lang{display:flex;justify-content:flex-end;margin:0 0 16px}
+.lang a{display:inline-flex;align-items:center;gap:10px;padding:9px 14px;border:1px solid var(--line);border-radius:12px;color:var(--cream);text-decoration:none;font-weight:700}
+.lang a:hover{border-color:var(--gold)}
+.lang svg{width:30px;height:20px;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<nav class="lang" aria-label="Language"><a href="../" hreflang="it" lang="it"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#008C45" d="M0 0h20v40H0z"/><path fill="#F4F5F0" d="M20 0h20v40H20z"/><path fill="#CD212A" d="M40 0h20v40H40z"/></svg>Italiano</a></nav>
+<img class="hero" src="img/cucca.jpg" width="1024" height="500" alt="Five Italian regional cards fanned out on green felt with the words How good is your hand?">
+<h1>Cucca, the Italian card game between Briscola and Bestia</h1>
+<p>Cucca is an Italian trick-taking card game for 4 players, played with 36 regional cards. Everyone starts at 21 points, each trick takes one away, and the first player to reach zero or less wins. Before each turn you decide whether to pass, play or call Cucca, which means taking on the other three alone.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Cucca for Android on Google Play</a></p>
+<div class="shots">
+<img src="img/01_presa.jpg" width="540" height="960" alt="Four Treviso cards played on the green table of Cucca, with the trump card at the top">
+<img src="img/02_decisione.jpg" width="540" height="960" alt="Choosing between Pass, Play and Cucca with a hand of Neapolitan cards">
+<img src="img/03_amici.jpg" width="540" height="960" alt="Private online room in Cucca with the code for friends and four players ready">
+<img src="img/04_cucca.jpg" width="540" height="960" alt="The player calls Cucca with a hand of Sicilian cards">
+<img src="img/06_mazzi.jpg" width="540" height="960" alt="The regional decks to choose from in the Cucca app">
+</div>
+
+<h2>The Android app</h2>
+<p>The app’s menus and tutorial are in Italian.</p>
+<ul>
+<li><strong>Online matches.</strong> From version 002.006: private rooms with friends, by link or code, and public rooms where you see the scores before joining. A short video ad plays before the match and keeps the server running.</li>
+<li><strong>Three difficulty levels.</strong> Easy for learning, Normal for a balanced match, Expert for players who count cards.</li>
+<li><strong>14 decks.</strong> Treviso, Naples, Sicily, Sardinia, Piacenza, Romagna, Bergamo, Brescia, Trento, Trieste, Milan, Genoa, Tuscany and French-suited.</li>
+<li><strong>Daily challenge.</strong> One match a day with the same cards for everyone: a single attempt and three stars to earn.</li>
+<li><strong>Tutorial and hints.</strong> The first hand is guided; after that, a hint tells you which move is best whenever you are in doubt.</li>
+</ul>
+
+<h2>How to play Cucca</h2>
+<ol>
+<li><strong>Deal.</strong> The dealer shuffles 36 cards (without the 2s), deals 5 to each player and turns one face up: its suit is the trump suit.</li>
+<li><strong>Choice.</strong> Clockwise, starting with the player after the dealer, everyone passes, plays or calls Cucca. With 6 points or fewer you cannot pass. If everyone passes, the cards are dealt again; if only one person plays, they drop 5 points without playing the cards.</li>
+<li><strong>Swap.</strong> Players who are in can swap up to 4 cards. There is no swap if Cucca has been called.</li>
+<li><strong>Tricks.</strong> Five tricks are played. You must follow suit and, if possible, beat the winning card. If you have no card of that suit you must play a trump; if you have no trumps either, play anything. Whoever leads a trick and holds the Ace of trumps must play it.</li>
+<li><strong>Points.</strong> Tricks are counted and the score is updated. The first player to reach zero or less wins.</li>
+</ol>
+<p>Ranking of the cards, from the highest: Ace, 3, King, Knight, Jack, 7, 6, 5, 4.</p>
+
+<h2>Scoring</h2>
+<div class="t"><table><thead><tr><th scope="col">Situation</th><th scope="col">Normal turn</th><th scope="col">Cucca</th><th scope="col">Cucca in Coins</th></tr></thead><tbody><tr><th scope="row">Each trick won</th><td>−1</td><td>−2</td><td>−4</td></tr><tr><th scope="row">No tricks won</th><td>+5</td><td>+10</td><td>+20</td></tr><tr><th scope="row">The caller misses the required tricks</th><td>—</td><td>+10</td><td>+20</td></tr><tr><th scope="row">Tricks required from the caller</th><td>—</td><td>3 of 5</td><td>5 of 5</td></tr></tbody></table></div>
+
+<h2>Cucca and Briscola compared</h2>
+<div class="t"><table><thead><tr><th scope="col"></th><th scope="col">Cucca</th><th scope="col">Briscola</th></tr></thead><tbody><tr><th scope="row">Players</th><td>4</td><td>2, 3 or 4</td></tr><tr><th scope="row">Cards</th><td>36, without the 2s</td><td>40</td></tr><tr><th scope="row">What counts</th><td>The number of tricks</td><td>The points of the cards won</td></tr><tr><th scope="row">Following suit</th><td>Required</td><td>Not required</td></tr><tr><th scope="row">Choice before playing</th><td>Pass, play or call Cucca</td><td>None</td></tr><tr><th scope="row">Swapping cards</th><td>Up to 4 cards</td><td>None</td></tr><tr><th scope="row">Who wins</th><td>The first to drop to zero</td><td>Whoever passes 60 points</td></tr></tbody></table></div>
+<p style="margin-top:16px">Like Bestia, Cucca lets you choose whether to play or pass, and punishes players who win nothing. In Cucca, though, the penalty is in points: there is no pot, no betting and no money.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>What is Cucca?</h3><p>Cucca is an Italian trick-taking card game for 4 players, played with 36 regional cards. Everyone starts at 21 points, each trick takes one away, and the first player to reach zero or less wins.</p><h3>How many cards do you need to play Cucca?</h3><p>You need 36 cards: a 40-card Italian regional deck without the four 2s. Each player gets 5 cards, and one card turned face up shows the trump suit.</p><h3>What is the ranking of the cards?</h3><p>From highest to lowest: Ace, 3, King, Knight, Jack, 7, 6, 5, 4.</p><h3>What happens when someone calls Cucca?</h3><p>The caller plays against everyone, nobody can pass and no cards are swapped. The caller must win at least 3 tricks out of 5, each worth 2 points, or take a 10-point penalty.</p><h3>What is a Cucca in Coins?</h3><p>It is a Cucca called when Coins (Denari) is the trump suit. The caller must win all 5 tricks: each is worth 4 points, so the score drops by 20. If the caller fails, it rises by 20.</p><h3>What happens if you win no tricks?</h3><p>A player who chose to play and wins no tricks goes up by 5 points. In a turn with a Cucca it is 10, or 20 if Coins is the trump suit.</p><h3>When can you not pass?</h3><p>You cannot pass with 6 points or fewer. Also, if someone calls Cucca, everyone plays.</p><h3>What is the difference between Cucca and Briscola?</h3><p>In Briscola you add up the points of the cards you win and you can play any card. In Cucca the number of tricks matters, you must follow suit, and you decide whether to take part before play starts.</p><h3>Can I play Cucca online with friends?</h3><p>Yes. From version 002.006 of the Android app you can create a private room and send the link or the code: 4 players, each on their own phone. There are public rooms too, and the computer takes any free seats.</p><h3>Can I play Cucca on my phone without internet?</h3><p>Yes. The Cucca app for Android lets you play against three computer opponents, and those matches work without a connection.</p><h3>Is the app in English?</h3><p>Not yet. The menus and the tutorial are in Italian; the rules on this page are all you need to follow a match.</p><h3>How much does the app cost?</h3><p>The app is free and contains ads.</p>
+<footer>The rules described here are the default ones in the Cucca app for Android. The starting points and other options can be changed in the settings.<br><a href="https://sites.google.com/view/cucca">Privacy policy</a> · <a href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Google Play</a></footer>
+</main>
+</body>
+</html>
