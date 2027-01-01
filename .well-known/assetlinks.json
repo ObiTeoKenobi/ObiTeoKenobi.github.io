@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.mcarraro.cucca",
+      "sha256_cert_fingerprints": ["5A:10:B2:AF:E3:27:5E:AA:E3:19:DC:22:BA:9C:F7:BA:81:7A:D2:F5:A6:96:B3:F7:DD:07:E6:6F:1E:0A:9A:16"]
+    }
+  }
+]

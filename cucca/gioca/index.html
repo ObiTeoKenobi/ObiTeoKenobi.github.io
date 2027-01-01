@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ti hanno invitato a giocare a Cucca</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ti hanno invitato a giocare a Cucca">
+<meta property="og:description" content="Tocca per entrare nella stanza. Cucca è un gioco di carte gratuito per Android.">
+<meta property="og:image" content="https://obiteokenobi.github.io/cucca/img/cucca.jpg">
+<link rel="icon" href="../img/icona.png">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0d3b2a;color:#f6ecd2;font:18px/1.5 system-ui,sans-serif;text-align:center}
+main{max-width:420px;padding:24px}
+img{width:112px;height:112px;border-radius:24px}
+h1{font-size:28px;line-height:1.2;color:#f3c95a;margin:16px 0 8px}
+#codice{font-size:48px;font-weight:800;letter-spacing:4px;color:#f3c95a;margin:8px 0}
+a.b{display:block;margin:14px 0;padding:16px;border-radius:18px;font-weight:700;text-decoration:none;color:#20180a;background:#f3c95a}
+a.s{background:none;color:#f6ecd2;border:2px solid #f3c95a}
+</style>
+</head>
+<body>
+<main>
+<img src="../img/icona.png" alt="Icona di Cucca">
+<h1>Ti hanno invitato a giocare a Cucca</h1>
+<div id="stanza" hidden>
+<p>Codice della stanza</p>
+<div id="codice"></div>
+<a class="b" id="apri" href="#">Apri il gioco</a>
+</div>
+<a class="b s" href="https://play.google.com/store/apps/details?id=it.mcarraro.cucca">Scarica Cucca dal Play Store</a>
+<p>Dopo averlo installato torna su questo link, oppure apri il gioco, tocca “Gioca online” e scrivi il codice. Cucca è solo per Android.</p>
+</main>
+<script>
+var c = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
+if (/^[A-HJKMNP-Z2-9]{6}$/.test(c)) {
+  document.getElementById("codice").textContent = c;
+  document.getElementById("apri").href = "intent://gioca?c=" + c + "#Intent;scheme=cucca;package=it.mcarraro.cucca;S.browser_fallback_url=" + encodeURIComponent("https://play.google.com/store/apps/details?id=it.mcarraro.cucca") + ";end";
+  document.getElementById("stanza").hidden = false;
+}
+</script>
+</body>
+</html>
